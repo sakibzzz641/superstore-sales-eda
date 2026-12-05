@@ -92,7 +92,7 @@ superstore-sales-eda/
 ## How to Run
 
 ```bash
-git clone https://github.com/<your-username>/superstore-sales-eda.git
+git clone https://github.com/sakibzzz641/superstore-sales-eda.git
 cd superstore-sales-eda
 pip install -r requirements.txt
 jupyter notebook notebooks/superstore_sales_eda.ipynb
